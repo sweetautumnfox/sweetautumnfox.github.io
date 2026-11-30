@@ -1,775 +1,102 @@
 <!DOCTYPE html>
-<html lang="en" data-direction="quiet">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jeongjun Lee — Theoretical ML & Active Inference</title>
-  <meta name="description" content="Jeongjun Lee — BSc student at GIST working on theoretical machine learning and active inference." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Althea Lee</title>
+  <meta name="description" content="Althea Lee studies how intelligent behavior emerges from simple parts. Theoretical ML and active inference at the Data Science Lab, GIST.">
+  <meta property="og:title" content="Althea Lee">
+  <meta property="og:description" content="Theoretical ML, active inference and the emergence of intelligence.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sweetautumnfox.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  <div id="root"></div>
 
-  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
-  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
-  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<div class="hero-band">
+  <svg class="hero-sky" viewBox="0 0 1360 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <ellipse cx="1010" cy="310" rx="270" ry="220" fill="none" stroke="#3d5a73" stroke-width="1.5"/>
+    <ellipse cx="1020" cy="315" rx="140" ry="112" fill="none" stroke="#f0b46a" stroke-width="1.5"/>
+    <g fill="#4c6377"><circle cx="60" cy="80" r="3"/><circle cx="190" cy="520" r="4"/><circle cx="330" cy="60" r="3"/><circle cx="470" cy="560" r="3"/><circle cx="560" cy="110" r="4"/><circle cx="650" cy="470" r="3"/><circle cx="700" cy="230" r="3"/><circle cx="640" cy="40" r="3"/><circle cx="820" cy="580" r="4"/><circle cx="900" cy="50" r="3"/><circle cx="1180" cy="40" r="3"/><circle cx="1310" cy="150" r="4"/><circle cx="1320" cy="470" r="3"/><circle cx="1220" cy="590" r="3"/><circle cx="110" cy="300" r="3"/><circle cx="1090" cy="570" r="3"/></g>
+    <g fill="#7fb0cf"><circle cx="800" cy="210" r="5"/><circle cx="780" cy="380" r="5"/><circle cx="900" cy="470" r="5"/><circle cx="1060" cy="130" r="5"/><circle cx="1200" cy="200" r="5"/><circle cx="1240" cy="380" r="5"/><circle cx="1130" cy="480" r="5"/><circle cx="930" cy="140" r="5"/></g>
+    <g fill="#f0b46a"><circle cx="960" cy="290" r="6"/><circle cx="1030" cy="260" r="6"/><circle cx="1090" cy="320" r="6"/><circle cx="1010" cy="360" r="6"/><circle cx="950" cy="350" r="6"/><circle cx="1070" cy="380" r="6"/></g>
+  </svg>
 
-  <!-- ============================================================
-       App code — inlined so the page opens by double-click (file://)
-       and on GitHub Pages alike. Order matters:
-       data → components → pages → notes → app.
-       ============================================================ -->
-
-  <!-- ---------- data ---------- -->
-  <script type="text/babel">
-/* Content data for the site — Jeongjun Lee (theoretical ML / active inference). */
-
-window.SITE = {
-  person: {
-    name: "Jeongjun Lee",
-    han: "이정준",
-    role: "BSc student, research intern",
-    affiliation: "Gwangju Institute of Science and Technology (GIST)",
-    location: "Gwangju, South Korea",
-    email: "sweetautumnfox@gm.gist.ac.kr",
-    blurbShort:
-      "I study how intelligent behavior emerges — drawing on active inference and the free-energy principle, and using machine-learning theory and statistical physics to build a rigorous framework for growing intelligence rather than designing it.",
-    interestsLine: ["Active inference", "Free-energy principle", "Theoretical ML", "Emergence"],
-    status: "BSc expected Feb 2027 · Data Science Lab, GIST",
-  },
-
-  about: {
-    paragraphs: [
-      "I'm an undergraduate researcher at the <strong>Data Science Lab</strong>, GIST (advisor: Prof. Sundong Kim), working at the intersection of <em>theoretical machine learning</em> and <em>active inference</em>. My focus is the emergence of intelligence — how intelligent behavior arises from simple principles.",
-      "I am currently working towards answering the question of how intelligent behaviors emerge, drawing core ideas from active inference and the free-energy principle, and utilizing machine-learning theory and statistical physics to develop a rigorous framework for analyzing how to <em>grow</em> intelligence, rather than design it.",
-      "My most recent work proposes a forcing condition under which simple prediction can lead to identification — explaining the dark-room and enlightened-room problems in active inference, and how intelligent agents like ourselves might mitigate them. I plan to continue this line to explain more complex facets of intelligence.",
-    ],
-    interests: [
-      { n: "01", title: "Active inference & the free-energy principle", body: "Perception, action, and learning as free-energy minimization — and what that framework formally implies for the agents we study and build." },
-      { n: "02", title: "Theoretical machine learning", body: "Using learning theory and statistical physics to understand when and how intelligent behavior can be grown rather than hand-designed." },
-      { n: "03", title: "Emergence of intelligence", body: "How complex, intelligent behavior arises from simple principles — including when prediction alone is enough to identify hidden structure." },
-    ],
-  },
-
-  projects: [
-    {
-      n: "01",
-      title: "When Prediction Is Not Enough: Identifying Hidden Structure under Partial Observation",
-      status: { label: "Accepted — EIML @ ICML 2026", cls: "status-preprint" },
-      tags: ["active inference", "world models", "theory"],
-      desc: [
-        "We give a forcing condition on an environment under which simple prediction can lead to identification in world-model learning — connecting it to the dark-room and enlightened-room problems in active inference. Accepted to the Epistemic Intelligence in Machine Learning (EIML) Workshop at ICML 2026; camera-ready and poster in preparation.",
-      ],
-    },
-    {
-      n: "02",
-      title: "A framework for the <em>emergence</em> of intelligence",
-      status: { label: "In progress", cls: "status-active" },
-      tags: ["active inference", "statistical physics", "theory"],
-      desc: [
-        "An ongoing effort to explain complex emergent properties of intelligence, drawing on the foundations of statistical physics and active inference — aiming at a rigorous account of how to grow intelligence rather than design it.",
-      ],
-    },
-  ],
-
-  news: [
-    { date: "2026", kind: "Accepted", html: 'Our paper <em>“When Prediction Is Not Enough: Identifying Hidden Structure under Partial Observation”</em> was accepted to the EIML Workshop at ICML 2026 — preparing the camera-ready version and poster.' },
-    { date: "Jun 2026", kind: "Selected", html: "Selected for the Research Track of the GIST AI Graduate School Creative Fusion Competition (AX Challenge)." },
-    { date: "May 2025", kind: "Lab", html: "Joined the Data Science Lab at GIST as a research intern (advisor: Prof. Sundong Kim)." },
-    { date: "Apr 2024", kind: "Lab", html: "Research internship at the Autonomous Computation Systems Lab (ACSL), GIST — studying Neural Radiance Fields (NeRF)." },
-  ],
-
-  // reverse-chronological short posts (the interactive centerpiece)
-  // `summary` shows in the feed; `full` shows on the post's own page.
-  notes: [],
-
-  cv: [
-    {
-      h: "Education",
-      entries: [
-        { role: "BSc, Electrical Engineering and Computer Science", org: "Gwangju Institute of Science and Technology (GIST)", when: "Mar 2023 — Feb 2027 (expected)", det: "Research intern focusing on theoretical machine learning and the emergence of intelligence." },
-      ],
-    },
-    {
-      h: "Research experience",
-      entries: [
-        { role: "Research intern", org: "Data Science Lab, GIST", when: "May 2025 — present", det: "Advisor: Prof. Sundong Kim. Developing a framework for the emergence of intelligence from statistical physics and active inference; proposed a forcing condition under which simple prediction leads to identification in world-model learning." },
-        { role: "Research intern", org: "Autonomous Computation Systems Lab (ACSL), GIST", when: "Apr 2024 — Jun 2024", det: "Studied extracting 3D representations from 2D images using Neural Radiance Fields (NeRF)." },
-      ],
-    },
-    {
-      h: "Publications",
-      entries: [
-        { role: "When Prediction Is Not Enough: Identifying Hidden Structure under Partial Observation", org: "EIML Workshop, ICML 2026", when: "2026", det: "Jeongjun Lee, Laura Mascarell, Lancelot Da Costa, Ukyo T. Tazawa, Sundong Kim." },
-      ],
-    },
-    {
-      h: "Experience",
-      entries: [
-        { role: "Founder", org: "GADA", when: "Apr 2023 — Aug 2025", det: "Founded an early-stage venture and led a 3-person team; designed a travel-planning agent and developed the product concept and brand." },
-      ],
-    },
-    {
-      h: "Honors",
-      entries: [
-        { role: "Research Track — GIST AI Graduate School Creative Fusion Competition (AX Challenge)", org: "GIST", when: "2026", det: "Selected participant." },
-      ],
-    },
-    {
-      h: "Skills",
-      skills: ["Python", "C/C++", "MATLAB", "NumPy", "SciPy", "Matplotlib", "PyTorch", "JAX", "LaTeX", "HTML"],
-    },
-  ],
-
-  links: [
-    { k: "Email", v: "sweetautumnfox@gm.gist.ac.kr", href: "mailto:sweetautumnfox@gm.gist.ac.kr" },
-    { k: "GitHub", v: "github.com/sweetautumnfox", href: "https://github.com/sweetautumnfox" },
-  ],
-};
-  </script>
-
-  <!-- ---------- components ---------- -->
-  <script type="text/babel">
-/* Shared UI: header/nav, hero variants, footer, small bits.
-   Exported to window at the bottom for cross-block use. */
-const { useState, useEffect, useRef } = React;
-
-const ROUTES = [
-  { id: "home", label: "About", num: "01" },
-  { id: "research", label: "Research", num: "02" },
-  { id: "notes", label: "Notes", num: "03" },
-  { id: "news", label: "News", num: "04" },
-  { id: "cv", label: "CV", num: "05" },
-  { id: "contact", label: "Contact", num: "06" },
-];
-
-/* small helper to render html strings from data */
-function Html({ as = "span", html, ...rest }) {
-  return React.createElement(as, { dangerouslySetInnerHTML: { __html: html }, ...rest });
-}
-
-function Header({ route, setRoute }) {
-  const [open, setOpen] = useState(false);
-  const go = (id) => { setRoute(id); setOpen(false); };
-  return (
-    <header className="site-header">
-      <div className="header-inner">
-        <div className="brand" onClick={() => go("home")}>
-          <span className="logomark" aria-hidden="true">
-            <span></span><span></span><span></span><span></span>
-          </span>
-          <span className="name">Jeongjun Lee</span>
-          <span className="han">이정준</span>
-        </div>
-
-        <nav className={"nav" + (open ? " open" : "")}>
-          {ROUTES.map((r) => (
-            <button
-              key={r.id}
-              className="nav-link"
-              aria-current={route === r.id}
-              onClick={() => go(r.id)}
-            >
-              <span className="nav-num">{r.num}</span>{r.label}
-            </button>
-          ))}
-        </nav>
-
-        <button className="menu-toggle" onClick={() => setOpen((o) => !o)} aria-label="Menu">
-          <span /><span /><span />
-        </button>
-      </div>
-    </header>
-  );
-}
-
-/* ---------- HERO variants ---------- */
-function Hero({ setRoute }) {
-  const p = window.SITE.person;
-  const tags = (
-    <div className="tagrow">
-      {p.interestsLine.map((t) => <span className="pill" key={t}>{t}</span>)}
-    </div>
-  );
-  const cta = (
-    <div className="cta-row">
-      <button className="btn" onClick={() => setRoute("research")}>
-        Read the research <span className="ar">→</span>
-      </button>
-      <button className="btn ghost" onClick={() => setRoute("notes")}>
-        Browse notes
-      </button>
-    </div>
-  );
-
-  return (
-    <section className="hero hero-quiet">
-      <div className="wrap">
-        <p className="eyebrow">{p.role} · GIST</p>
-        <h1 className="h-name" style={{ marginTop: 18 }}>
-          Jeongjun Lee
-        </h1>
-        <span className="title-stripe" aria-hidden="true"></span>
-        <p className="lead h-sub">{p.blurbShort}</p>
-        {tags}
-        {cta}
-      </div>
-    </section>
-  );
-}
-
-function SectionHead({ num, title, kicker }) {
-  return (
-    <div className="section-head">
-      <span className="num">{num}</span>
-      <div>
-        {kicker && <p className="eyebrow" style={{ marginBottom: 6 }}>{kicker}</p>}
-        <h2>{title}</h2>
-      </div>
-    </div>
-  );
-}
-
-function Footer({ setRoute }) {
-  const p = window.SITE.person;
-  return (
-    <footer className="site-footer">
-      <div className="footer-stripe" aria-hidden="true"></div>
-      <div className="wrap footer-inner">
-        <div className="fcol">© 2026 Jeongjun Lee · {p.affiliation.split("(")[0].trim()}</div>
-        <div className="fcol">
-          <a href={"mailto:" + p.email}>{p.email}</a>
-        </div>
-        <div className="fcol">
-          Built with care · <a href="#" onClick={(e) => { e.preventDefault(); setRoute("notes"); }}>Notes</a>
-        </div>
-      </div>
-    </footer>
-  );
-}
-
-Object.assign(window, { ROUTES, Html, Header, Hero, SectionHead, Footer });
-  </script>
-
-  <!-- ---------- pages ---------- -->
-  <script type="text/babel">
-/* Page sections: About, Research, News, CV, Contact.
-   Notes feed lives in its own block. */
-
-function AboutPage({ setRoute }) {
-  const S = window.SITE;
-  const a = S.about;
-  const p = S.person;
-  return (
-    <div className="page">
-      <Hero setRoute={setRoute} />
-
-      <section className="section wrap">
-        <hr className="rule" />
-        <div className="about-grid" style={{ marginTop: 40 }}>
-          <aside className="about-aside">
-            <p className="eyebrow label">About</p>
-            <ul className="facts">
-              <li><span className="k">Role</span><span className="v">{p.role}, GIST</span></li>
-              <li><span className="k">Field</span><span className="v">Theoretical ML · Active inference</span></li>
-              <li><span className="k">Based</span><span className="v">{p.location}</span></li>
-              <li><span className="k">Status</span><span className="v">{p.status}</span></li>
-            </ul>
-          </aside>
-          <div className="about-body">
-            {a.paragraphs.map((para, i) => (
-              <Html as="p" key={i} html={para} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section wrap">
-        <SectionHead num="—" title="What I think about" kicker="Interests" />
-        <div className="interests">
-          {a.interests.map((it) => (
-            <div className="interest" key={it.n}>
-              <span className="n">{it.n}</span>
-              <h3>{it.title}</h3>
-              <p>{it.body}</p>
-            </div>
-          ))}
-        </div>
-        <div style={{ marginTop: 34 }}>
-          <button className="arrow-link" onClick={() => setRoute("research")}>
-            See current projects <span className="ar">→</span>
-          </button>
-        </div>
-      </section>
-    </div>
-  );
-}
-
-function ResearchPage({ setRoute }) {
-  const projects = window.SITE.projects;
-  return (
-    <div className="page wrap section" style={{ paddingTop: "clamp(40px,7vw,80px)" }}>
-      <p className="eyebrow"><span className="mark">●</span> 02 / Research</p>
-      <h1 style={{ fontSize: "var(--fs-h1)", marginTop: 16, maxWidth: "18ch" }}>
-        Current projects & working questions
-      </h1>
-      <span className="title-stripe" aria-hidden="true"></span>
-      <p className="lead measure" style={{ marginTop: 20 }}>
-        A mix of theory and small experiments. Several start as posts in the Notes feed and graduate here once they hold together.
-      </p>
-
-      <div className="projects" style={{ marginTop: 44 }}>
-        {projects.map((pr) => (
-          <article className="project" key={pr.n}>
-            <div className="pn">{pr.n}</div>
-            <div>
-              <Html as="h3" html={pr.title} />
-              <div className="pmeta">
-                <span className={"tag " + pr.status.cls}>{pr.status.label}</span>
-                {pr.tags.map((t) => <span className="tag" key={t}>{t}</span>)}
-              </div>
-            </div>
-            <div className="pdesc">
-              {pr.desc.map((d, i) => <Html as="p" key={i} html={d} />)}
-            </div>
-            {pr.figure && <div className="pfig"><span className="ph">{pr.figure}</span></div>}
-          </article>
-        ))}
-      </div>
-
-      <div style={{ marginTop: 40 }}>
-        <button className="arrow-link" onClick={() => setRoute("notes")}>
-          Read the raw ideas in Notes <span className="ar">→</span>
-        </button>
-      </div>
-    </div>
-  );
-}
-
-function NewsPage() {
-  const news = window.SITE.news;
-  return (
-    <div className="page wrap section" style={{ paddingTop: "clamp(40px,7vw,80px)" }}>
-      <p className="eyebrow"><span className="mark">●</span> 04 / News</p>
-      <h1 style={{ fontSize: "var(--fs-h1)", marginTop: 16 }}>Recent updates</h1>
-      <span className="title-stripe" aria-hidden="true"></span>
-      <p className="lead measure" style={{ marginTop: 20 }}>
-        Talks, preprints, and the occasional bit of news.
-      </p>
-      <div className="news-list" style={{ marginTop: 40 }}>
-        {news.map((it, i) => (
-          <div className="news-item" key={i}>
-            <div className="date">{it.date}</div>
-            <div className="body">
-              <span className="kind">{it.kind}</span>
-              <Html html={it.html} />
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function CVPage() {
-  const cv = window.SITE.cv;
-  return (
-    <div className="page wrap section" style={{ paddingTop: "clamp(40px,7vw,80px)" }}>
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 20, flexWrap: "wrap" }}>
-        <div>
-          <p className="eyebrow"><span className="mark">●</span> 05 / CV</p>
-          <h1 style={{ fontSize: "var(--fs-h1)", marginTop: 16 }}>Curriculum vitae</h1>
-          <span className="title-stripe" aria-hidden="true"></span>
-        </div>
-        <a className="btn ghost" href="Jeongjun_Lee_CV.pdf" download="Jeongjun_Lee_CV.pdf">
-          Download PDF <span className="ar">↓</span>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="site-name" href="index.html">Althea Lee</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="research.html">Research</a>
+        <a href="theory-group.html">Theory group</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+        <a class="about-btn" href="about.html">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11.5 10.5A5.5 5.5 0 0 1 6 2.2a6 6 0 1 0 7.8 7.2 5.5 5.5 0 0 1-2.3 1.1z"/></svg>
+          <span>About me</span>
         </a>
-      </div>
-
-      <div style={{ marginTop: 44 }}>
-        {cv.map((block, i) => (
-          <div className="cv-block" key={i}>
-            <div className="cv-h">{block.h}</div>
-            <div>
-              {block.skills ? (
-                <div className="skill-grid">
-                  {block.skills.map((s) => <span className="pill" key={s}>{s}</span>)}
-                </div>
-              ) : (
-                block.entries.map((e, j) => (
-                  <div className="cv-entry" key={j}>
-                    <div className="row">
-                      <span className="role">{e.role}</span>
-                      <span className="when">{e.when}</span>
-                    </div>
-                    {e.org && <div className="org">{e.org}</div>}
-                    {e.det && <div className="det">{e.det}</div>}
-                  </div>
-                ))
-              )}
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function ContactPage() {
-  const S = window.SITE;
-  const p = S.person;
-  return (
-    <div className="page wrap section" style={{ paddingTop: "clamp(40px,7vw,80px)" }}>
-      <p className="eyebrow"><span className="mark">●</span> 06 / Contact</p>
-      <div className="contact-grid" style={{ marginTop: 28 }}>
-        <div>
-          <p className="contact-big">
-            I'm always glad to talk about active inference, the free-energy principle, or theoretical machine learning.{" "}
-            Write to me at <a href={"mailto:" + p.email}>{p.email}</a>.
-          </p>
-          <p className="lead measure" style={{ marginTop: 26 }}>
-            If a question here sparked something, that's the best possible opener.
-          </p>
-        </div>
-        <ul className="links-list">
-          {S.links.map((l) => (
-            <li key={l.k}>
-              <a href={l.href} onClick={(e) => { if (l.href === "#") e.preventDefault(); }}>
-                <span className="lk">{l.k}</span>
-                <span className="lv">{l.v} ↗</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </div>
-  );
-}
-
-Object.assign(window, { AboutPage, ResearchPage, NewsPage, CVPage, ContactPage });
-  </script>
-
-  <!-- ---------- notes ---------- -->
-  <script type="text/babel">
-/* Notes — interactive reverse-chronological feed + individual post pages.
-   Feed: tag filtering, free-text search, like (persisted), compose a draft.
-   Post page: full long-form content, back link, prev/next navigation. */
-const { useState: useStateN, useMemo, useEffect: useEffectN } = React;
-
-const NOW = new Date("2026-06-09T12:00:00");
-
-function relTime(dateStr) {
-  const d = new Date(dateStr + "T12:00:00");
-  const days = Math.round((NOW - d) / 86400000);
-  if (days <= 0) return "today";
-  if (days === 1) return "yesterday";
-  if (days < 7) return days + " days ago";
-  if (days < 30) return Math.round(days / 7) + "w ago";
-  if (days < 365) return Math.round(days / 30) + "mo ago";
-  return Math.round(days / 365) + "y ago";
-}
-function absDate(dateStr) {
-  const d = new Date(dateStr + "T12:00:00");
-  return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-}
-
-const LIKE_KEY = "jl_note_likes_v1";
-const OPEN_KEY = "jl_note_open_v1";
-
-function loadJSON(key, fallback) {
-  try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }
-  catch (e) { return fallback; }
-}
-
-/* a single card in the feed */
-function NoteCard({ note, onOpen, onToggleTag, activeTags, liked, onLike }) {
-  return (
-    <article className="note">
-      <div className="ntime">
-        {relTime(note.date)}
-        <span className="abs">{absDate(note.date)}</span>
-      </div>
-      <div className="nbody">
-        <h3 className="ntitle" onClick={() => onOpen(note.id)}>
-          <Html as="span" html={note.title} />
-        </h3>
-        <div className="ntext">
-          <Html as="p" html={note.summary} />
-        </div>
-        <button className="readmore" onClick={() => onOpen(note.id)}>
-          Read full note <span className="ar">→</span>
-        </button>
-        <div className="nfoot">
-          <div className="ntags">
-            {note.tags.map((t) => (
-              <button
-                key={t}
-                className="ntag"
-                onClick={() => onToggleTag(t)}
-                style={activeTags.includes(t) ? { color: "var(--accent)" } : null}
-              >#{t}</button>
-            ))}
-          </div>
-          <div className="nactions">
-            <span className="readmins">{note.readMins} min</span>
-            <button className="icon-btn" data-on={liked} onClick={() => onLike(note.id)}>
-              <span className="heart">{liked ? "♥" : "♡"}</span> {liked ? "liked" : "like"}
-            </button>
-          </div>
-        </div>
-      </div>
-    </article>
-  );
-}
-
-/* full post page */
-function NoteDetail({ note, prev, next, onClose, onOpen, onTag, liked, onLike }) {
-  useEffectN(() => { window.scrollTo({ top: 0 }); }, [note.id]);
-  return (
-    <article className="note-detail page">
-      <button className="note-back" onClick={onClose}>
-        <span className="ar">←</span> All notes
-      </button>
-
-      <header className="nd-head">
-        <p className="eyebrow">
-          {note.draft ? <span className="accent">Draft · </span> : null}
-          {absDate(note.date)} · {relTime(note.date)} · {note.readMins} min read
-        </p>
-        <Html as="h1" className="nd-title" html={note.title} />
-        <div className="nd-tags">
-          {note.tags.map((t) => (
-            <button key={t} className="chip" onClick={() => onTag(t)}>#{t}</button>
-          ))}
-        </div>
-      </header>
-
-      <div className="nd-body">
-        {(note.full || [note.summary]).map((para, i) => (
-          <Html as="p" key={i} html={para} />
-        ))}
-      </div>
-
-      <div className="nd-actions">
-        <button className="icon-btn" data-on={liked} onClick={() => onLike(note.id)}>
-          <span className="heart">{liked ? "♥" : "♡"}</span> {liked ? "liked" : "like this note"}
-        </button>
-        <button className="arrow-link" onClick={onClose}>Back to the feed</button>
-      </div>
-
-      <nav className="nd-nav">
-        <div className="nd-navcell">
-          {next ? (
-            <button className="nd-navbtn" onClick={() => onOpen(next.id)}>
-              <span className="nd-dir">← Older</span>
-              <Html as="span" className="nd-navtitle" html={next.title} />
-            </button>
-          ) : <span className="nd-end">— oldest note —</span>}
-        </div>
-        <div className="nd-navcell end">
-          {prev ? (
-            <button className="nd-navbtn right" onClick={() => onOpen(prev.id)}>
-              <span className="nd-dir">Newer →</span>
-              <Html as="span" className="nd-navtitle" html={prev.title} />
-            </button>
-          ) : <span className="nd-end">— latest note —</span>}
-        </div>
       </nav>
-    </article>
-  );
-}
+    </header>
 
-function NotesPage() {
-  const baseNotes = window.SITE.notes;
-  const [activeTags, setActiveTags] = useStateN([]);
-  const [openId, setOpenId] = useStateN(() => localStorage.getItem(OPEN_KEY) || null);
-  const [likes, setLikes] = useStateN(() => {
-    const stored = loadJSON(LIKE_KEY, null);
-    if (stored) return stored;
-    const seed = {};
-    baseNotes.forEach((n) => { if (n.liked) seed[n.id] = true; });
-    return seed;
-  });
+    <section class="hero">
+      <p class="mono eyebrow">Theoretical ML · Active inference · Emergence</p>
+      <h1>Althea Lee</h1>
+      <p class="mono muted">formerly Jeongjun Lee</p>
+      <p class="lead">I study how intelligent behavior emerges from simple parts. My current work is a particle framework for analysing complex emergence.</p>
+      <p class="mono muted">Data Science Lab, GIST · BSc expected Feb 2027</p>
+    </section>
+  </div>
+</div>
 
-  useEffectN(() => { localStorage.setItem(LIKE_KEY, JSON.stringify(likes)); }, [likes]);
-  useEffectN(() => {
-    if (openId) localStorage.setItem(OPEN_KEY, openId);
-    else localStorage.removeItem(OPEN_KEY);
-  }, [openId]);
+<main class="wrap">
 
-  const allNotes = useMemo(() => {
-    return [...baseNotes].sort((a, b) => (a.date < b.date ? 1 : -1));
-  }, [baseNotes]);
-
-  const allTags = useMemo(() => {
-    const counts = {};
-    allNotes.forEach((n) => n.tags.forEach((t) => { counts[t] = (counts[t] || 0) + 1; }));
-    return Object.entries(counts).sort((a, b) => b[1] - a[1]);
-  }, [allNotes]);
-
-  const toggleTag = (t) =>
-    setActiveTags((cur) => (cur.includes(t) ? cur.filter((x) => x !== t) : [...cur, t]));
-
-  const onLike = (id) => setLikes((cur) => ({ ...cur, [id]: !cur[id] }));
-
-  const openNote = (id) => setOpenId(id);
-  const closeNote = () => { setOpenId(null); window.scrollTo({ top: 0 }); };
-  const tagFromDetail = (t) => { setOpenId(null); setActiveTags([t]); window.scrollTo({ top: 0 }); };
-
-  const filtered = useMemo(() => {
-    return allNotes.filter((n) =>
-      activeTags.length === 0 || activeTags.every((t) => n.tags.includes(t))
-    );
-  }, [allNotes, activeTags]);
-
-  /* ---- post page ---- */
-  const openIndex = allNotes.findIndex((n) => n.id === openId);
-  if (openId && openIndex !== -1) {
-    const note = allNotes[openIndex];
-    return (
-      <div className="wrap section" style={{ paddingTop: "clamp(32px,6vw,64px)" }}>
-        <NoteDetail
-          note={note}
-          prev={allNotes[openIndex - 1] || null}
-          next={allNotes[openIndex + 1] || null}
-          onClose={closeNote}
-          onOpen={openNote}
-          onTag={tagFromDetail}
-          liked={!!likes[note.id]}
-          onLike={onLike}
-        />
-      </div>
-    );
-  }
-
-  /* ---- feed ---- */
-  return (
-    <div className="page wrap section" style={{ paddingTop: "clamp(40px,7vw,80px)" }}>
-      <p className="eyebrow"><span className="mark">●</span> 03 / Notes</p>
-      <h1 style={{ fontSize: "var(--fs-h1)", marginTop: 16 }}>
-        A notebook of <span className="serif-italic accent">unfinished</span> ideas
-      </h1>
-      <span className="title-stripe" aria-hidden="true"></span>
-      <p className="lead notes-intro" style={{ marginTop: 18 }}>
-        Short posts, newest first. Half-formed thoughts on active inference, theory, and things I'm reading.
-        Click any note to read the full version.
-      </p>
-
-      {allTags.length > 0 && (
-        <div className="notes-controls">
-          <div className="tagfilter">
-            {allTags.map(([t, c]) => (
-              <button
-                key={t}
-                className="chip"
-                data-on={activeTags.includes(t)}
-                onClick={() => toggleTag(t)}
-              >
-                #{t} <span className="c">{c}</span>
-              </button>
-            ))}
-            {activeTags.length > 0 && (
-              <button className="chip" onClick={() => setActiveTags([])}>clear ×</button>
-            )}
-          </div>
-        </div>
-      )}
-
-      {allNotes.length > 0 && (
-        <div className="feed-meta">
-          {filtered.length} {filtered.length === 1 ? "note" : "notes"}
-          {activeTags.length > 0 && " · " + activeTags.map((t) => "#" + t).join(" + ")}
-        </div>
-      )}
-
-      <div className="feed">
-        {filtered.length === 0 ? (
-          <div className="empty">{activeTags.length ? "No notes match that. Try clearing a filter." : "No notes yet — check back soon."}</div>
-        ) : (
-          filtered.map((n) => (
-            <NoteCard
-              key={n.id}
-              note={n}
-              onOpen={openNote}
-              onToggleTag={toggleTag}
-              activeTags={activeTags}
-              liked={!!likes[n.id]}
-              onLike={onLike}
-            />
-          ))
-        )}
-      </div>
+  <section class="section first" aria-labelledby="research-label">
+    <h2 class="section-label" id="research-label">Research</h2>
+    <div class="cards">
+      <a class="card" href="research.html#particle-framework">
+        <p class="status">In progress</p>
+        <h3>The particle framework</h3>
+        <p>A method for analysing complex emergence in closed systems of particles and their partitions. The aim is a blueprint for studying intelligence without fixing a definition of it first.</p>
+      </a>
+      <article class="card">
+        <p class="status venue">EIML Workshop, ICML 2026</p>
+        <h3><a href="research.html#when-prediction-is-not-enough">When Prediction Is Not Enough</a></h3>
+        <p>A forcing condition on the environment under which simple prediction identifies hidden structure under partial observation.</p>
+        <p class="authors">J. Lee, L. Mascarell, L. Da Costa, U. T. Tazawa, S. Kim</p>
+        <a class="btn" href="assets/papers/when-prediction-is-not-enough.pdf" download><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 7 8 10.5 11.5 7M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Paper (PDF)</span></a>
+      </article>
     </div>
-  );
-}
+  </section>
 
-Object.assign(window, { NotesPage });
-  </script>
+  <section class="section" aria-labelledby="group-label">
+    <h2 class="section-label" id="group-label">Theory group</h2>
+    <div class="blurb">
+      <h3>Theory group lead</h3>
+      <p>I lead a theory group that gathers researchers from different fields working toward a general theory of intelligence.</p>
+      <a class="mono" href="theory-group.html">About the group →</a>
+    </div>
+  </section>
 
-  <!-- ---------- app ---------- -->
-  <script type="text/babel">
-/* App: routing, persistence. */
-const { useState: useStateA, useEffect: useEffectA } = React;
+  <section class="section" aria-labelledby="news-label">
+    <h2 class="section-label" id="news-label">News</h2>
+    <ul class="news">
+      <li><span class="date">Nov 2026</span><span class="what">Started leading a theory group working toward a general theory of intelligence.</span></li>
+      <li><span class="date">2026</span><span class="what">Paper accepted to the EIML Workshop at ICML 2026.</span></li>
+      <li><span class="date">Jun 2026</span><span class="what">Selected for the Research Track of the GIST AX Challenge.</span></li>
+      <li><span class="date">May 2025</span><span class="what">Joined the Data Science Lab at GIST as a research intern (advisor: Prof. Sundong Kim).</span></li>
+      <li><span class="date">Apr 2024</span><span class="what">Research internship at the Autonomous Computation Systems Lab (ACSL), GIST, studying Neural Radiance Fields (NeRF).</span></li>
+    </ul>
+  </section>
 
-const ROUTE_KEY = "jl_route_v1";
+  <footer class="site-footer">
+    <span>Althea Lee · Gwangju, South Korea</span>
+    <span><a href="mailto:sweetautumnfox@gm.gist.ac.kr">Email</a> · <a href="https://github.com/sweetautumnfox">GitHub</a> · <a href="cv.html">CV</a></span>
+  </footer>
 
-function App() {
-  const [route, setRouteRaw] = useStateA(() => {
-    const h = (location.hash || "").replace("#", "");
-    if (ROUTES.some((r) => r.id === h)) return h;
-    return localStorage.getItem(ROUTE_KEY) || "home";
-  });
+</main>
 
-  const setRoute = (id) => {
-    setRouteRaw(id);
-    localStorage.setItem(ROUTE_KEY, id);
-    if (history.replaceState) history.replaceState(null, "", "#" + id);
-    else location.hash = id;
-    window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
-  };
-
-  useEffectA(() => {
-    const onHash = () => {
-      const h = (location.hash || "").replace("#", "");
-      if (ROUTES.some((r) => r.id === h)) setRouteRaw(h);
-    };
-    window.addEventListener("hashchange", onHash);
-    return () => window.removeEventListener("hashchange", onHash);
-  }, []);
-
-  // intercept in-content links that carry data-route
-  useEffectA(() => {
-    const handler = (e) => {
-      const a = e.target.closest("[data-route]");
-      if (a) { e.preventDefault(); setRoute(a.getAttribute("data-route")); }
-    };
-    document.addEventListener("click", handler);
-    return () => document.removeEventListener("click", handler);
-  }, []);
-
-  let Page;
-  switch (route) {
-    case "research": Page = <ResearchPage setRoute={setRoute} />; break;
-    case "notes": Page = <NotesPage />; break;
-    case "news": Page = <NewsPage />; break;
-    case "cv": Page = <CVPage />; break;
-    case "contact": Page = <ContactPage />; break;
-    default: Page = <AboutPage setRoute={setRoute} />;
-  }
-
-  return (
-    <React.Fragment>
-      <Header route={route} setRoute={setRoute} />
-      <main key={route}>{Page}</main>
-      <Footer setRoute={setRoute} />
-    </React.Fragment>
-  );
-}
-
-ReactDOM.createRoot(document.getElementById("root")).render(<App />);
-  </script>
 </body>
 </html>
