@@ -12,8 +12,9 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
+  <script src="js/lang.js"></script>
 </head>
 <body>
 
@@ -28,25 +29,26 @@
 
   <div class="wrap">
     <header class="site-header">
-      <a class="site-name" href="index.html">Althea Lee</a>
+      <a class="site-name" href="index.html"><span lang="en">Althea Lee</span><span lang="ko">이시아</span></a>
       <nav class="site-nav" aria-label="Main">
-        <a href="research.html">Research</a>
-        <a href="theory-group.html">Theory group</a>
+        <a href="research.html"><span lang="en">Research</span><span lang="ko">연구</span></a>
+        <a href="theory-group.html"><span lang="en">Theory group</span><span lang="ko">이론 그룹</span></a>
         <a href="cv.html">CV</a>
-        <a href="contact.html">Contact</a>
-        <a class="about-btn" href="about.html">
+        <a href="contact.html"><span lang="en">Contact</span><span lang="ko">연락처</span></a>
+        <button class="lang-toggle" type="button" aria-label="Switch language / 언어 바꾸기"><span data-l="en">EN</span><span aria-hidden="true">/</span><span data-l="ko">한국어</span></button>
+      <a class="about-btn" href="about.html">
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11.5 10.5A5.5 5.5 0 0 1 6 2.2a6 6 0 1 0 7.8 7.2 5.5 5.5 0 0 1-2.3 1.1z"/></svg>
-          <span>About me</span>
+          <span><span lang="en">About me</span><span lang="ko">소개</span></span>
         </a>
       </nav>
     </header>
 
     <section class="hero">
-      <p class="mono eyebrow">Theoretical ML · Active inference · Emergence</p>
-      <h1>Althea Lee</h1>
-      <p class="mono muted">formerly Jeongjun Lee</p>
-      <p class="lead">I study how intelligent behavior emerges from simple parts. My current work is a particle framework for analysing complex emergence.</p>
-      <p class="mono muted">Data Science Lab, GIST · BSc expected Feb 2027</p>
+      <p class="mono eyebrow"><span lang="en">Theoretical ML · Active inference · Emergence</span><span lang="ko">이론 머신러닝 · 능동 추론 · 창발</span></p>
+      <h1><span lang="en">Althea Lee</span><span lang="ko">이시아</span></h1>
+      <p class="mono muted"><span lang="en">formerly Jeongjun Lee</span><span lang="ko">Althea Lee · 이전 이름 이정준</span></p>
+      <p class="lead"><span lang="en">I study how intelligent behavior emerges from simple parts. My current work is a particle framework for analysing complex emergence.</span><span lang="ko">단순한 요소들로부터 지능적인 행동이 어떻게 창발하는지 연구합니다. 지금은 복잡한 창발을 분석하기 위한 입자 프레임워크를 만들고 있습니다.</span></p>
+      <p class="mono muted"><span lang="en">Data Science Lab, GIST · BSc expected Feb 2027</span><span lang="ko">GIST 데이터 사이언스 연구실 · 2027년 2월 학사 졸업 예정</span></p>
     </section>
   </div>
 </div>
@@ -54,46 +56,46 @@
 <main class="wrap">
 
   <section class="section first" aria-labelledby="research-label">
-    <h2 class="section-label" id="research-label">Research</h2>
+    <h2 class="section-label" id="research-label"><span lang="en">Research</span><span lang="ko">연구</span></h2>
     <div class="cards">
       <a class="card" href="research.html#particle-framework">
-        <p class="status">In progress</p>
-        <h3>The particle framework</h3>
-        <p>A method for analysing complex emergence in closed systems of particles and their partitions. The aim is a blueprint for studying intelligence without fixing a definition of it first.</p>
+        <p class="status"><span lang="en">In progress</span><span lang="ko">진행 중</span></p>
+        <h3><span lang="en">The particle framework</span><span lang="ko">입자 프레임워크</span></h3>
+        <p><span lang="en">A method for analysing complex emergence in closed systems of particles and their partitions. The aim is a blueprint for studying intelligence without fixing a definition of it first.</span><span lang="ko">입자들로 이루어진 닫힌 계와 그 분할에서 일어나는 복잡한 창발을 분석하는 방법론입니다. 지능을 먼저 정의하지 않고도 지능을 연구할 수 있는 청사진을 만드는 것이 목표입니다.</span></p>
       </a>
       <article class="card">
-        <p class="status venue">EIML Workshop, ICML 2026</p>
+        <p class="status venue"><span lang="en">EIML Workshop, ICML 2026</span><span lang="ko">ICML 2026 EIML 워크숍</span></p>
         <h3><a href="research.html#when-prediction-is-not-enough">When Prediction Is Not Enough</a></h3>
-        <p>A forcing condition on the environment under which simple prediction identifies hidden structure under partial observation.</p>
+        <p><span lang="en">A forcing condition on the environment under which simple prediction identifies hidden structure under partial observation.</span><span lang="ko">부분 관측 상황에서 단순한 예측만으로 숨은 구조를 식별할 수 있게 하는 환경의 강제 조건(forcing condition)을 제시합니다.</span></p>
         <p class="authors">J. Lee, L. Mascarell, L. Da Costa, U. T. Tazawa, S. Kim</p>
-        <a class="btn" href="assets/papers/when-prediction-is-not-enough.pdf" download><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 7 8 10.5 11.5 7M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Paper (PDF)</span></a>
+        <a class="btn" href="assets/papers/when-prediction-is-not-enough.pdf" download><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 7 8 10.5 11.5 7M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span lang="en">Paper (PDF)</span><span lang="ko">논문 (PDF)</span></span></a>
       </article>
     </div>
   </section>
 
   <section class="section" aria-labelledby="group-label">
-    <h2 class="section-label" id="group-label">Theory group</h2>
+    <h2 class="section-label" id="group-label"><span lang="en">Theory group</span><span lang="ko">이론 그룹</span></h2>
     <div class="blurb">
-      <h3>Theory group lead</h3>
-      <p>I lead a theory group that gathers researchers from different fields working toward a general theory of intelligence.</p>
-      <a class="mono" href="theory-group.html">About the group →</a>
+      <h3><span lang="en">Theory group lead</span><span lang="ko">이론 그룹 리드</span></h3>
+      <p><span lang="en">I lead a theory group that gathers researchers from different fields working toward a general theory of intelligence.</span><span lang="ko">지능의 일반 이론을 향해 서로 다른 분야의 연구자들이 모이는 이론 그룹을 이끌고 있습니다.</span></p>
+      <a class="mono" href="theory-group.html"><span lang="en">About the group →</span><span lang="ko">그룹 소개 →</span></a>
     </div>
   </section>
 
   <section class="section" aria-labelledby="news-label">
-    <h2 class="section-label" id="news-label">News</h2>
+    <h2 class="section-label" id="news-label"><span lang="en">News</span><span lang="ko">소식</span></h2>
     <ul class="news">
-      <li><span class="date">Nov 2026</span><span class="what">Started leading a theory group working toward a general theory of intelligence.</span></li>
-      <li><span class="date">2026</span><span class="what">Paper accepted to the EIML Workshop at ICML 2026.</span></li>
-      <li><span class="date">Jun 2026</span><span class="what">Selected for the Research Track of the GIST AX Challenge.</span></li>
-      <li><span class="date">May 2025</span><span class="what">Joined the Data Science Lab at GIST as a research intern (advisor: Prof. Sundong Kim).</span></li>
-      <li><span class="date">Apr 2024</span><span class="what">Research internship at the Autonomous Computation Systems Lab (ACSL), GIST, studying Neural Radiance Fields (NeRF).</span></li>
+      <li><span class="date"><span lang="en">Nov 2026</span><span lang="ko">2026.11</span></span><span class="what"><span lang="en">Started leading a theory group working toward a general theory of intelligence.</span><span lang="ko">지능의 일반 이론을 목표로 하는 이론 그룹을 이끌기 시작했습니다.</span></span></li>
+      <li><span class="date">2026</span><span class="what"><span lang="en">Paper accepted to the EIML Workshop at ICML 2026.</span><span lang="ko">ICML 2026 EIML 워크숍에 논문이 채택되었습니다.</span></span></li>
+      <li><span class="date"><span lang="en">Jun 2026</span><span lang="ko">2026.06</span></span><span class="what"><span lang="en">Selected for the Research Track of the GIST AX Challenge.</span><span lang="ko">GIST AX 챌린지 연구 트랙에 선정되었습니다.</span></span></li>
+      <li><span class="date"><span lang="en">May 2025</span><span lang="ko">2025.05</span></span><span class="what"><span lang="en">Joined the Data Science Lab at GIST as a research intern (advisor: Prof. Sundong Kim).</span><span lang="ko">GIST 데이터 사이언스 연구실에 연구 인턴으로 합류했습니다 (지도교수: 김선동 교수님).</span></span></li>
+      <li><span class="date"><span lang="en">Apr 2024</span><span lang="ko">2024.04</span></span><span class="what"><span lang="en">Research internship at the Autonomous Computation Systems Lab (ACSL), GIST, studying Neural Radiance Fields (NeRF).</span><span lang="ko">GIST Autonomous Computation Systems Lab(ACSL)에서 연구 인턴으로 Neural Radiance Fields(NeRF)를 공부했습니다.</span></span></li>
     </ul>
   </section>
 
   <footer class="site-footer">
-    <span>Althea Lee · Gwangju, South Korea</span>
-    <span><a href="mailto:sweetautumnfox@gm.gist.ac.kr">Email</a> · <a href="https://github.com/sweetautumnfox">GitHub</a> · <a href="cv.html">CV</a></span>
+    <span><span lang="en">Althea Lee · Gwangju, South Korea</span><span lang="ko">이시아 · 대한민국 광주</span></span>
+    <span><a href="mailto:sweetautumnfox@gm.gist.ac.kr"><span lang="en">Email</span><span lang="ko">이메일</span></a> · <a href="https://github.com/sweetautumnfox">GitHub</a> · <a href="cv.html">CV</a></span>
   </footer>
 
 </main>

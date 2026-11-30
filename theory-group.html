@@ -11,23 +11,25 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
+  <script src="js/lang.js"></script>
 </head>
 <body>
 
 <div class="wrap">
 
   <header class="site-header">
-    <a class="site-name" href="index.html">Althea Lee</a>
+    <a class="site-name" href="index.html"><span lang="en">Althea Lee</span><span lang="ko">이시아</span></a>
     <nav class="site-nav" aria-label="Main">
-      <a href="research.html">Research</a>
-      <a href="theory-group.html" aria-current="page">Theory group</a>
+      <a href="research.html"><span lang="en">Research</span><span lang="ko">연구</span></a>
+      <a href="theory-group.html" aria-current="page"><span lang="en">Theory group</span><span lang="ko">이론 그룹</span></a>
       <a href="cv.html">CV</a>
-      <a href="contact.html">Contact</a>
+      <a href="contact.html"><span lang="en">Contact</span><span lang="ko">연락처</span></a>
+      <button class="lang-toggle" type="button" aria-label="Switch language / 언어 바꾸기"><span data-l="en">EN</span><span aria-hidden="true">/</span><span data-l="ko">한국어</span></button>
       <a class="about-btn" href="about.html">
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11.5 10.5A5.5 5.5 0 0 1 6 2.2a6 6 0 1 0 7.8 7.2 5.5 5.5 0 0 1-2.3 1.1z"/></svg>
-        <span>About me</span>
+        <span><span lang="en">About me</span><span lang="ko">소개</span></span>
       </a>
     </nav>
   </header>
@@ -35,44 +37,44 @@
   <main>
 
     <section class="page-head">
-      <h1>Theory group</h1>
-      <blockquote class="mission">Our goal is to work towards a general theory of intelligence by bringing together researchers interested in the theoretical aspects of artificial intelligence and providing a space to share their work and find collaborators.</blockquote>
+      <h1><span lang="en">Theory group</span><span lang="ko">이론 그룹</span></h1>
+      <blockquote class="mission"><span lang="en">Our goal is to work towards a general theory of intelligence by bringing together researchers interested in the theoretical aspects of artificial intelligence and providing a space to share their work and find collaborators.</span><span lang="ko">우리의 목표는 인공지능의 이론적 측면에 관심 있는 연구자들을 한데 모으고, 각자의 연구를 공유하며 협업자를 찾을 수 있는 공간을 제공함으로써 지능의 일반 이론을 향해 나아가는 것입니다.</span></blockquote>
     </section>
 
     <section class="cv-section" aria-labelledby="tg-how">
-      <h2 id="tg-how">How it works</h2>
+      <h2 id="tg-how"><span lang="en">How it works</span><span lang="ko">운영 방식</span></h2>
       <div class="prose">
-        <p>We meet every two weeks. Each session has one main talk, where a member presents their own work to the rest of the group. Newer members follow with short introductions: five to ten minutes on what they work on and what they're stuck on.</p>
-        <p>Every talk gets a thread afterwards, so the conversation and any collaboration can continue there.</p>
+        <p><span lang="en">We meet every two weeks. Each session has one main talk, where a member presents their own work to the rest of the group. Newer members follow with short introductions: five to ten minutes on what they work on and what they're stuck on.</span><span lang="ko">2주에 한 번 모입니다. 매 세션에는 구성원 한 명이 자신의 연구를 발표하는 메인 발표가 있고, 이어서 새로 온 구성원들이 5~10분 동안 무엇을 연구하는지, 어디에서 막혀 있는지 짧게 소개합니다.</span></p>
+        <p><span lang="en">Every talk gets a thread afterwards, so the conversation and any collaboration can continue there.</span><span lang="ko">발표마다 스레드가 열려서, 이후의 대화와 협업을 그곳에서 이어 갈 수 있습니다.</span></p>
       </div>
     </section>
 
     <section class="cv-section" aria-labelledby="tg-why">
-      <h2 id="tg-why">Why we do it this way</h2>
+      <h2 id="tg-why"><span lang="en">Why we do it this way</span><span lang="ko">이렇게 하는 이유</span></h2>
       <div class="prose">
-        <p>Our members work on very different things: theoretical machine learning, neuroscience, and active world modeling. Almost none of it overlaps, and we think that's the point.</p>
-        <p>A general theory of intelligence is unlikely to come out of one subfield, so the most useful thing we can do for each other is make our work understandable across them. Talks are pitched at a smart outsider, and everyone presents eventually.</p>
+        <p><span lang="en">Our members work on very different things: theoretical machine learning, neuroscience, and active world modeling. Almost none of it overlaps, and we think that's the point.</span><span lang="ko">구성원들의 연구 분야는 이론 머신러닝, 신경과학, 능동적 월드 모델링으로 서로 많이 다릅니다. 겹치는 부분이 거의 없는데, 저희는 바로 그 점이 핵심이라고 생각합니다.</span></p>
+        <p><span lang="en">A general theory of intelligence is unlikely to come out of one subfield, so the most useful thing we can do for each other is make our work understandable across them. Talks are pitched at a smart outsider, and everyone presents eventually.</span><span lang="ko">지능의 일반 이론이 하나의 세부 분야에서만 나올 가능성은 낮습니다. 그래서 서로에게 해 줄 수 있는 가장 유용한 일은 분야를 넘어 각자의 연구를 이해할 수 있게 만드는 것입니다. 발표는 해당 분야 밖의 청중도 따라올 수 있게 준비하고, 모든 구성원이 언젠가는 발표를 합니다.</span></p>
       </div>
     </section>
 
     <section class="cv-section" aria-labelledby="tg-who">
-      <h2 id="tg-who">Who it's for</h2>
+      <h2 id="tg-who"><span lang="en">Who it's for</span><span lang="ko">이런 분께</span></h2>
       <div class="prose">
-        <p>Researchers at any stage who work on theoretical questions about intelligence, and who are willing to explain their work to people outside their field and listen to work outside their own.</p>
+        <p><span lang="en">Researchers at any stage who work on theoretical questions about intelligence, and who are willing to explain their work to people outside their field and listen to work outside their own.</span><span lang="ko">지능에 관한 이론적 질문을 다루는 연구자라면 어느 단계에 있든 환영합니다. 자신의 분야 밖 사람들에게 연구를 설명하고, 자신의 분야 밖 연구에 귀 기울일 의향이 있으면 됩니다.</span></p>
       </div>
     </section>
 
     <section class="cv-section" aria-labelledby="tg-join">
-      <h2 id="tg-join">Joining</h2>
+      <h2 id="tg-join"><span lang="en">Joining</span><span lang="ko">참여하기</span></h2>
       <div class="prose">
-        <p>We're a small group and still setting things up. We plan to open to more members soon.</p>
-        <p>If this sounds like you, <a href="mailto:sweetautumnfox@gm.gist.ac.kr?subject=Theory%20group">email me</a>.</p>
+        <p><span lang="en">We're a small group and still setting things up. We plan to open to more members soon.</span><span lang="ko">아직은 작은 그룹이고, 준비해 가는 중입니다. 곧 더 많은 분께 문을 열 계획입니다.</span></p>
+        <p><span lang="en">If this sounds like you, <a href="mailto:sweetautumnfox@gm.gist.ac.kr?subject=Theory%20group">email me</a>.</span><span lang="ko">관심이 있으시다면 <a href="mailto:sweetautumnfox@gm.gist.ac.kr?subject=Theory%20group">이메일</a>을 보내 주세요.</span></p>
       </div>
     </section>
 
     <footer class="site-footer">
-      <span>Althea Lee · Gwangju, South Korea</span>
-      <span><a href="mailto:sweetautumnfox@gm.gist.ac.kr">Email</a> · <a href="https://github.com/sweetautumnfox">GitHub</a> · <a href="cv.html">CV</a></span>
+      <span><span lang="en">Althea Lee · Gwangju, South Korea</span><span lang="ko">이시아 · 대한민국 광주</span></span>
+      <span><a href="mailto:sweetautumnfox@gm.gist.ac.kr"><span lang="en">Email</span><span lang="ko">이메일</span></a> · <a href="https://github.com/sweetautumnfox">GitHub</a> · <a href="cv.html">CV</a></span>
     </footer>
 
   </main>

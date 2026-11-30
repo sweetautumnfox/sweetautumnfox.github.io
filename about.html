@@ -11,8 +11,9 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
+  <script src="js/lang.js"></script>
 </head>
 <body class="about">
 
@@ -42,15 +43,16 @@
   <div class="wrap">
 
     <header class="site-header">
-      <a class="site-name" href="index.html">Althea Lee</a>
+      <a class="site-name" href="index.html"><span lang="en">Althea Lee</span><span lang="ko">이시아</span></a>
       <nav class="site-nav" aria-label="Main">
-        <a href="research.html">Research</a>
-        <a href="theory-group.html">Theory group</a>
+        <a href="research.html"><span lang="en">Research</span><span lang="ko">연구</span></a>
+        <a href="theory-group.html"><span lang="en">Theory group</span><span lang="ko">이론 그룹</span></a>
         <a href="cv.html">CV</a>
-        <a href="contact.html">Contact</a>
-        <a class="about-btn" href="about.html" aria-current="page">
+        <a href="contact.html"><span lang="en">Contact</span><span lang="ko">연락처</span></a>
+        <button class="lang-toggle" type="button" aria-label="Switch language / 언어 바꾸기"><span data-l="en">EN</span><span aria-hidden="true">/</span><span data-l="ko">한국어</span></button>
+      <a class="about-btn" href="about.html" aria-current="page">
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11.5 10.5A5.5 5.5 0 0 1 6 2.2a6 6 0 1 0 7.8 7.2 5.5 5.5 0 0 1-2.3 1.1z"/></svg>
-          <span>About me</span>
+          <span><span lang="en">About me</span><span lang="ko">소개</span></span>
         </a>
       </nav>
     </header>
@@ -78,34 +80,34 @@
             <g fill="#f6dcae"><circle cx="190.8" cy="107" r="3.5"/><circle cx="100.5" cy="60.2" r="3.5"/><circle cx="20" cy="12" r="3.5"/><circle cx="144.8" cy="94.1" r="2.6"/><circle cx="119.1" cy="39.4" r="2"/><circle cx="129.7" cy="20.6" r="1.8"/><circle cx="149.2" cy="73.9" r="1.8"/><circle cx="146.6" cy="105.6" r="1.8"/><circle cx="133.3" cy="141.6" r="1.8"/><circle cx="119.1" cy="148.1" r="1.8"/></g>
           </svg>
 
-          <h1>Hi, I'm Althea <span class="pronouns">she/they</span></h1>
+          <h1><span lang="en">Hi, I'm Althea</span><span lang="ko">안녕하세요, 이시아예요</span> <span class="pronouns">she/they</span></h1>
           <p class="emoji-row" aria-hidden="true">😼🏳️‍⚧️🎸</p>
 
-          <p class="first-para">I am in my final undergraduate semester at GIST in Gwangju, where I work with Prof. Sundong Kim at the Data Science Lab. The question that drives me most is what intelligence is, and how it emerges from seemingly nothing.</p>
-          <p>My professional life isn't my only one. I have a collection of projects designing actuators, robots and drones. I also experiment with fashion, play the bass and video games, cook, visit and admire aquariums, and go cafe and bar hopping. My real power is somehow finding the time for all of these outside of work.</p>
-          <p><strong class="say-hi">Say hi!</strong> I like hearing from people working on similar problems, people who are curious, and people who share interests! <a href="mailto:sweetautumnfox@gm.gist.ac.kr">Email me</a> or find me on <a href="https://github.com/sweetautumnfox">GitHub</a>.</p>
+          <p class="first-para"><span lang="en">I am in my final undergraduate semester at GIST in Gwangju, where I work with Prof. Sundong Kim at the Data Science Lab. The question that drives me most is what intelligence is, and how it emerges from seemingly nothing.</span><span lang="ko">광주에 있는 GIST에서 학부 마지막 학기를 보내고 있고, 데이터 사이언스 연구실에서 김선동 교수님과 함께 연구하고 있어요. 저를 가장 움직이는 질문은 지능이란 무엇인지, 그리고 지능이 어떻게 아무것도 없어 보이는 곳에서 창발하는지예요.</span></p>
+          <p><span lang="en">My professional life isn't my only one. I have a collection of projects designing actuators, robots and drones. I also experiment with fashion, play the bass and video games, cook, visit and admire aquariums, and go cafe and bar hopping. My real power is somehow finding the time for all of these outside of work.</span><span lang="ko">연구가 제 삶의 전부는 아니에요. 액추에이터, 로봇, 드론을 설계하는 프로젝트들을 하고 있고, 패션도 이것저것 시도해 보고, 베이스를 치고, 게임을 하고, 요리를 하고, 아쿠아리움을 구경하러 다니고, 카페와 바를 찾아다녀요. 제 진짜 능력은 일하는 틈틈이 이 모든 걸 할 시간을 어떻게든 만들어 내는 거예요.</span></p>
+          <p><span lang="en"><strong class="say-hi">Say hi!</strong> I like hearing from people working on similar problems, people who are curious, and people who share interests! <a href="mailto:sweetautumnfox@gm.gist.ac.kr">Email me</a> or find me on <a href="https://github.com/sweetautumnfox">GitHub</a>.</span><span lang="ko"><strong class="say-hi">인사해 주세요!</strong> 비슷한 문제를 고민하는 분, 호기심 많은 분, 관심사가 겹치는 분의 연락은 언제나 반가워요! <a href="mailto:sweetautumnfox@gm.gist.ac.kr">이메일</a>을 보내시거나 <a href="https://github.com/sweetautumnfox">GitHub</a>에서 찾아 주세요.</span></p>
         </div>
 
         <img class="portrait" src="assets/althea.jpg" width="889" height="1600" alt="Althea in a dark jacket, grey scarf and long black skirt, taking a mirror photo">
       </section>
 
       <section class="about-section" aria-labelledby="hobbies-label">
-        <h2 class="about-label" id="hobbies-label">When I'm not doing research</h2>
+        <h2 class="about-label" id="hobbies-label"><span lang="en">When I'm not doing research</span><span lang="ko">연구하지 않을 때는</span></h2>
         <div class="hobbies">
           <article class="hobby wide">
             <div class="title-row">
               <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="8" ry="10" fill="none" stroke="#f0b46a" stroke-width="2"/><line x1="7" y1="12" x2="17" y2="12" stroke="#f0b46a" stroke-width="2"/></svg>
               <h3>Theta</h3>
             </div>
-            <p>A project name I design cool things under: an in-house actuator, a six-legged walking robot, flying-wing drones. All of it lives in CAD and simulation for now.</p>
+            <p><span lang="en">A project name I design cool things under: an in-house actuator, a six-legged walking robot, flying-wing drones. All of it lives in CAD and simulation for now.</span><span lang="ko">멋진 것들을 설계할 때 쓰는 프로젝트 이름이에요. 직접 만드는 액추에이터, 여섯 다리 보행 로봇, 플라잉 윙 드론까지. 지금은 전부 CAD와 시뮬레이션 안에 있어요.</span></p>
           </article>
           <article class="hobby">
-            <h3>🎸 Bass</h3>
-            <p>I started not long ago but I practice! I love playing along to Arctic Monkeys.</p>
+            <h3><span lang="en">🎸 Bass</span><span lang="ko">🎸 베이스</span></h3>
+            <p><span lang="en">I started not long ago but I practice! I love playing along to Arctic Monkeys.</span><span lang="ko">시작한 지 얼마 안 됐지만 열심히 연습해요! Arctic Monkeys 곡에 맞춰 치는 걸 좋아해요.</span></p>
           </article>
           <article class="hobby">
-            <h3>🦈 Aquariums</h3>
-            <p>I love watching sharks and rays swim in the big tank. There's nothing that calms me down more.</p>
+            <h3><span lang="en">🦈 Aquariums</span><span lang="ko">🦈 아쿠아리움</span></h3>
+            <p><span lang="en">I love watching sharks and rays swim in the big tank. There's nothing that calms me down more.</span><span lang="ko">큰 수조에서 상어와 가오리가 헤엄치는 걸 바라보는 게 정말 좋아요. 그것만큼 마음이 차분해지는 게 없어요.</span></p>
           </article>
         </div>
       </section>
@@ -123,8 +125,8 @@
 
   <div class="ground">
     <footer class="site-footer wrap">
-      <span>Althea Lee · Gwangju, South Korea</span>
-      <span><a href="mailto:sweetautumnfox@gm.gist.ac.kr">Email</a> · <a href="https://github.com/sweetautumnfox">GitHub</a> · <a href="cv.html">CV</a></span>
+      <span><span lang="en">Althea Lee · Gwangju, South Korea</span><span lang="ko">이시아 · 대한민국 광주</span></span>
+      <span><a href="mailto:sweetautumnfox@gm.gist.ac.kr"><span lang="en">Email</span><span lang="ko">이메일</span></a> · <a href="https://github.com/sweetautumnfox">GitHub</a> · <a href="cv.html">CV</a></span>
     </footer>
   </div>
 

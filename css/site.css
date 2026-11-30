@@ -13,8 +13,8 @@
   --amber-soft: #f6cf9a;
   --blue: #8fc0de;
 
-  --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-body: "Manrope", "Noto Sans KR", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Noto Sans KR", ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --maxw: 1160px;
   color-scheme: dark;
@@ -508,4 +508,38 @@ body.about {
   .cv-entry .when { color: #555; font-size: 9pt; }
   .cv-entry .det { color: #333; font-size: 10pt; }
   .tags li { color: #333; border-color: #bbb; }
+}
+
+/* ---------- language toggle (EN / KO) ---------- */
+
+html:not([data-lang="ko"]) [lang="ko"] { display: none !important; }
+html[data-lang="ko"] [lang="en"] { display: none !important; }
+html[data-lang="ko"] body { word-break: keep-all; overflow-wrap: break-word; }
+html[data-lang="ko"] .hero h1,
+html[data-lang="ko"] .page-head h1,
+html[data-lang="ko"] .intro-text h1 { letter-spacing: -0.01em; font-weight: 600; }
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 4px;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: #7f8b97;
+  cursor: pointer;
+}
+.lang-toggle:hover { color: var(--muted); }
+.lang-toggle:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 4px; }
+html:not([data-lang="ko"]) .lang-toggle [data-l="en"],
+html[data-lang="ko"] .lang-toggle [data-l="ko"] { color: var(--white); }
+
+@media print { .lang-toggle { display: none; } }
+
+/* Korean set in the monospace labels: tighten the wide monospace word gap */
+html[data-lang="ko"] :is(.site-nav, .mono, .section-label, .about-label, .site-footer, .news .date,
+  .card .status, .project .status, .tags, .cv-section > h2, .cv-entry .when, .btn, .links-list .lk) {
+  word-spacing: -0.28em;
 }

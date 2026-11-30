@@ -11,23 +11,25 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
+  <script src="js/lang.js"></script>
 </head>
 <body>
 
 <div class="wrap">
 
   <header class="site-header">
-    <a class="site-name" href="index.html">Althea Lee</a>
+    <a class="site-name" href="index.html"><span lang="en">Althea Lee</span><span lang="ko">이시아</span></a>
     <nav class="site-nav" aria-label="Main">
-      <a href="research.html" aria-current="page">Research</a>
-      <a href="theory-group.html">Theory group</a>
+      <a href="research.html" aria-current="page"><span lang="en">Research</span><span lang="ko">연구</span></a>
+      <a href="theory-group.html"><span lang="en">Theory group</span><span lang="ko">이론 그룹</span></a>
       <a href="cv.html">CV</a>
-      <a href="contact.html">Contact</a>
+      <a href="contact.html"><span lang="en">Contact</span><span lang="ko">연락처</span></a>
+      <button class="lang-toggle" type="button" aria-label="Switch language / 언어 바꾸기"><span data-l="en">EN</span><span aria-hidden="true">/</span><span data-l="ko">한국어</span></button>
       <a class="about-btn" href="about.html">
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11.5 10.5A5.5 5.5 0 0 1 6 2.2a6 6 0 1 0 7.8 7.2 5.5 5.5 0 0 1-2.3 1.1z"/></svg>
-        <span>About me</span>
+        <span><span lang="en">About me</span><span lang="ko">소개</span></span>
       </a>
     </nav>
   </header>
@@ -35,58 +37,58 @@
   <main>
 
     <section class="page-head">
-      <h1>Research</h1>
-      <p class="lead">I study how intelligent behavior emerges, drawing on active inference and the free-energy principle, and using machine-learning theory and statistical physics to build a rigorous framework for growing intelligence rather than designing it.</p>
-      <p class="soft">My most recent work proposes a forcing condition under which simple prediction can lead to identification. It explains the dark-room and enlightened-room problems in active inference, and how intelligent agents like ourselves might mitigate them. I plan to continue this line to explain more complex facets of intelligence.</p>
+      <h1><span lang="en">Research</span><span lang="ko">연구</span></h1>
+      <p class="lead"><span lang="en">I study how intelligent behavior emerges, drawing on active inference and the free-energy principle, and using machine-learning theory and statistical physics to build a rigorous framework for growing intelligence rather than designing it.</span><span lang="ko">지능적인 행동이 어떻게 창발하는지 연구합니다. 능동 추론과 자유 에너지 원리에서 출발해, 머신러닝 이론과 통계물리를 바탕으로 지능을 설계하는 대신 길러내기 위한 엄밀한 프레임워크를 만들고자 합니다.</span></p>
+      <p class="soft"><span lang="en">My most recent work proposes a forcing condition under which simple prediction can lead to identification. It explains the dark-room and enlightened-room problems in active inference, and how intelligent agents like ourselves might mitigate them. I plan to continue this line to explain more complex facets of intelligence.</span><span lang="ko">가장 최근 연구에서는 단순한 예측이 식별로 이어질 수 있는 강제 조건을 제안했습니다. 이 조건은 능동 추론의 다크룸(dark-room) 문제와 인라이튼드룸(enlightened-room) 문제를 설명하고, 우리 같은 지능적 행위자가 이를 어떻게 완화할 수 있는지 보여 줍니다. 앞으로 이 흐름을 이어 지능의 더 복잡한 측면들을 설명해 나갈 계획입니다.</span></p>
     </section>
 
     <section class="section" aria-labelledby="interests-label">
-      <h2 class="section-label" id="interests-label">Interests</h2>
+      <h2 class="section-label" id="interests-label"><span lang="en">Interests</span><span lang="ko">관심 분야</span></h2>
       <div class="interests">
         <article class="interest">
           <p class="num">01</p>
-          <h3>Active inference and the free-energy principle</h3>
-          <p>Perception, action, and learning as free-energy minimization, and what that framework formally implies for the agents we study and build.</p>
+          <h3><span lang="en">Active inference and the free-energy principle</span><span lang="ko">능동 추론과 자유 에너지 원리</span></h3>
+          <p><span lang="en">Perception, action, and learning as free-energy minimization, and what that framework formally implies for the agents we study and build.</span><span lang="ko">지각, 행동, 학습을 자유 에너지 최소화로 바라보는 관점, 그리고 그 틀이 우리가 연구하고 만드는 행위자에 대해 형식적으로 함의하는 것.</span></p>
         </article>
         <article class="interest">
           <p class="num">02</p>
-          <h3>Theoretical machine learning</h3>
-          <p>Using learning theory and statistical physics to understand when and how intelligent behavior can be grown rather than hand-designed.</p>
+          <h3><span lang="en">Theoretical machine learning</span><span lang="ko">이론 머신러닝</span></h3>
+          <p><span lang="en">Using learning theory and statistical physics to understand when and how intelligent behavior can be grown rather than hand-designed.</span><span lang="ko">학습 이론과 통계물리를 이용해, 지능적인 행동을 직접 설계하지 않고 길러낼 수 있는 조건과 방법을 이해하는 것.</span></p>
         </article>
         <article class="interest">
           <p class="num">03</p>
-          <h3>Emergence of intelligence</h3>
-          <p>How complex, intelligent behavior arises from simple principles, including when prediction alone is enough to identify hidden structure.</p>
+          <h3><span lang="en">Emergence of intelligence</span><span lang="ko">지능의 창발</span></h3>
+          <p><span lang="en">How complex, intelligent behavior arises from simple principles, including when prediction alone is enough to identify hidden structure.</span><span lang="ko">단순한 원리에서 복잡하고 지능적인 행동이 어떻게 생겨나는지, 그리고 예측만으로 숨은 구조를 식별할 수 있는 때는 언제인지.</span></p>
         </article>
       </div>
     </section>
 
     <section class="section" aria-labelledby="projects-label">
-      <h2 class="section-label" id="projects-label">Projects</h2>
+      <h2 class="section-label" id="projects-label"><span lang="en">Projects</span><span lang="ko">프로젝트</span></h2>
       <div class="projects">
 
         <article class="project" id="particle-framework">
-          <p class="status">In progress</p>
-          <h3>The particle framework</h3>
-          <p>An ongoing effort to explain complex emergent properties of intelligence, drawing on the foundations of statistical physics and active inference. It aims at a rigorous account of how to grow intelligence rather than design it.</p>
-          <ul class="tags"><li>active inference</li><li>statistical physics</li><li>theory</li></ul>
+          <p class="status"><span lang="en">In progress</span><span lang="ko">진행 중</span></p>
+          <h3><span lang="en">The particle framework</span><span lang="ko">입자 프레임워크</span></h3>
+          <p><span lang="en">An ongoing effort to explain complex emergent properties of intelligence, drawing on the foundations of statistical physics and active inference. It aims at a rigorous account of how to grow intelligence rather than design it.</span><span lang="ko">통계물리와 능동 추론의 기초 위에서 지능의 복잡한 창발적 성질을 설명하려는 진행 중인 연구입니다. 지능을 설계하는 대신 길러내는 방법을 엄밀하게 설명하는 것을 목표로 합니다.</span></p>
+          <ul class="tags"><li><span lang="en">active inference</span><span lang="ko">능동 추론</span></li><li><span lang="en">statistical physics</span><span lang="ko">통계물리</span></li><li><span lang="en">theory</span><span lang="ko">이론</span></li></ul>
         </article>
 
         <article class="project" id="when-prediction-is-not-enough">
-          <p class="status venue">Accepted · EIML Workshop, ICML 2026</p>
+          <p class="status venue"><span lang="en">Accepted · EIML Workshop, ICML 2026</span><span lang="ko">채택 · ICML 2026 EIML 워크숍</span></p>
           <h3>When Prediction Is Not Enough: Identifying Hidden Structure under Partial Observation</h3>
-          <p>We give a forcing condition on an environment under which simple prediction can lead to identification in world-model learning, connecting it to the dark-room and enlightened-room problems in active inference. Accepted to the Epistemic Intelligence in Machine Learning (EIML) Workshop at ICML 2026.</p>
+          <p><span lang="en">We give a forcing condition on an environment under which simple prediction can lead to identification in world-model learning, connecting it to the dark-room and enlightened-room problems in active inference. Accepted to the Epistemic Intelligence in Machine Learning (EIML) Workshop at ICML 2026.</span><span lang="ko">월드 모델 학습에서 단순한 예측이 식별로 이어질 수 있게 하는 환경의 강제 조건을 제시하고, 이를 능동 추론의 다크룸·인라이튼드룸 문제와 연결합니다. ICML 2026의 Epistemic Intelligence in Machine Learning(EIML) 워크숍에 채택되었습니다.</span></p>
           <p class="authors">Jeongjun Lee, Laura Mascarell, Lancelot Da Costa, Ukyo T. Tazawa, Sundong Kim</p>
-          <ul class="tags"><li>active inference</li><li>world models</li><li>theory</li></ul>
-          <a class="btn" href="assets/papers/when-prediction-is-not-enough.pdf" download><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 7 8 10.5 11.5 7M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Paper (PDF)</span></a>
+          <ul class="tags"><li><span lang="en">active inference</span><span lang="ko">능동 추론</span></li><li><span lang="en">world models</span><span lang="ko">월드 모델</span></li><li><span lang="en">theory</span><span lang="ko">이론</span></li></ul>
+          <a class="btn" href="assets/papers/when-prediction-is-not-enough.pdf" download><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 7 8 10.5 11.5 7M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span lang="en">Paper (PDF)</span><span lang="ko">논문 (PDF)</span></span></a>
         </article>
 
       </div>
     </section>
 
     <footer class="site-footer">
-      <span>Althea Lee · Gwangju, South Korea</span>
-      <span><a href="mailto:sweetautumnfox@gm.gist.ac.kr">Email</a> · <a href="https://github.com/sweetautumnfox">GitHub</a> · <a href="cv.html">CV</a></span>
+      <span><span lang="en">Althea Lee · Gwangju, South Korea</span><span lang="ko">이시아 · 대한민국 광주</span></span>
+      <span><a href="mailto:sweetautumnfox@gm.gist.ac.kr"><span lang="en">Email</span><span lang="ko">이메일</span></a> · <a href="https://github.com/sweetautumnfox">GitHub</a> · <a href="cv.html">CV</a></span>
     </footer>
 
   </main>

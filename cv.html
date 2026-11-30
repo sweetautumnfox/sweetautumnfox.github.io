@@ -11,23 +11,25 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
+  <script src="js/lang.js"></script>
 </head>
 <body>
 
 <div class="wrap">
 
   <header class="site-header">
-    <a class="site-name" href="index.html">Althea Lee</a>
+    <a class="site-name" href="index.html"><span lang="en">Althea Lee</span><span lang="ko">이시아</span></a>
     <nav class="site-nav" aria-label="Main">
-      <a href="research.html">Research</a>
-      <a href="theory-group.html">Theory group</a>
+      <a href="research.html"><span lang="en">Research</span><span lang="ko">연구</span></a>
+      <a href="theory-group.html"><span lang="en">Theory group</span><span lang="ko">이론 그룹</span></a>
       <a href="cv.html" aria-current="page">CV</a>
-      <a href="contact.html">Contact</a>
+      <a href="contact.html"><span lang="en">Contact</span><span lang="ko">연락처</span></a>
+      <button class="lang-toggle" type="button" aria-label="Switch language / 언어 바꾸기"><span data-l="en">EN</span><span aria-hidden="true">/</span><span data-l="ko">한국어</span></button>
       <a class="about-btn" href="about.html">
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11.5 10.5A5.5 5.5 0 0 1 6 2.2a6 6 0 1 0 7.8 7.2 5.5 5.5 0 0 1-2.3 1.1z"/></svg>
-        <span>About me</span>
+        <span><span lang="en">About me</span><span lang="ko">소개</span></span>
       </a>
     </nav>
   </header>
@@ -35,89 +37,89 @@
   <main>
 
     <section class="page-head">
-      <h1>Curriculum vitae</h1>
-      <p class="lead">Althea Lee <span class="mono muted">formerly Jeongjun Lee</span></p>
-      <p class="mono muted">BSc expected Feb 2027 · Data Science Lab, GIST · Gwangju, South Korea</p>
-      <a class="btn" href="assets/Althea_Lee_CV.pdf" download><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 7 8 10.5 11.5 7M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Download CV (PDF)</span></a>
+      <h1><span lang="en">Curriculum vitae</span><span lang="ko">이력서</span></h1>
+      <p class="lead"><span lang="en">Althea Lee <span class="mono muted">formerly Jeongjun Lee</span></span><span lang="ko">이시아 <span class="mono muted">Althea Lee · 이전 이름 이정준</span></span></p>
+      <p class="mono muted"><span lang="en">BSc expected Feb 2027 · Data Science Lab, GIST · Gwangju, South Korea</span><span lang="ko">2027년 2월 학사 졸업 예정 · GIST 데이터 사이언스 연구실 · 대한민국 광주</span></p>
+      <a class="btn" href="assets/Althea_Lee_CV.pdf" download><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 7 8 10.5 11.5 7M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span lang="en">Download CV (PDF)</span><span lang="ko">CV 다운로드 (영문 PDF)</span></span></a>
     </section>
 
     <section class="cv-section" aria-labelledby="cv-education">
-      <h2 id="cv-education">Education</h2>
+      <h2 id="cv-education"><span lang="en">Education</span><span lang="ko">학력</span></h2>
       <div class="cv-entries">
         <article class="cv-entry">
-          <h3>BSc, Electrical Engineering and Computer Science</h3>
-          <p class="org">Gwangju Institute of Science and Technology (GIST)</p>
-          <p class="when">Mar 2023 – Feb 2027 (expected)</p>
-          <p class="det">Research intern focusing on theoretical machine learning and the emergence of intelligence.</p>
+          <h3><span lang="en">BSc, Electrical Engineering and Computer Science</span><span lang="ko">전기전자컴퓨터공학 학사</span></h3>
+          <p class="org"><span lang="en">Gwangju Institute of Science and Technology (GIST)</span><span lang="ko">광주과학기술원 (GIST)</span></p>
+          <p class="when"><span lang="en">Mar 2023 – Feb 2027 (expected)</span><span lang="ko">2023.03 – 2027.02 (예정)</span></p>
+          <p class="det"><span lang="en">Research intern focusing on theoretical machine learning and the emergence of intelligence.</span><span lang="ko">이론 머신러닝과 지능의 창발을 중심으로 연구 인턴 활동.</span></p>
         </article>
       </div>
     </section>
 
     <section class="cv-section" aria-labelledby="cv-research">
-      <h2 id="cv-research">Research experience</h2>
+      <h2 id="cv-research"><span lang="en">Research experience</span><span lang="ko">연구 경력</span></h2>
       <div class="cv-entries">
         <article class="cv-entry">
-          <h3>Research intern</h3>
-          <p class="org">Data Science Lab, GIST</p>
-          <p class="when">May 2025 – present</p>
-          <p class="det">Advisor: Prof. Sundong Kim. Developing a framework for the emergence of intelligence from statistical physics and active inference; proposed a forcing condition under which simple prediction leads to identification in world-model learning.</p>
+          <h3><span lang="en">Research intern</span><span lang="ko">연구 인턴</span></h3>
+          <p class="org"><span lang="en">Data Science Lab, GIST</span><span lang="ko">GIST 데이터 사이언스 연구실</span></p>
+          <p class="when"><span lang="en">May 2025 – present</span><span lang="ko">2025.05 – 현재</span></p>
+          <p class="det"><span lang="en">Advisor: Prof. Sundong Kim. Developing a framework for the emergence of intelligence from statistical physics and active inference; proposed a forcing condition under which simple prediction leads to identification in world-model learning.</span><span lang="ko">지도교수: 김선동 교수님. 통계물리와 능동 추론을 바탕으로 지능의 창발에 관한 프레임워크를 개발하고 있으며, 월드 모델 학습에서 단순한 예측이 식별로 이어지는 강제 조건을 제안함.</span></p>
         </article>
         <article class="cv-entry">
-          <h3>Research intern</h3>
-          <p class="org">Autonomous Computation Systems Lab (ACSL), GIST</p>
-          <p class="when">Apr 2024 – Jun 2024</p>
-          <p class="det">Studied extracting 3D representations from 2D images using Neural Radiance Fields (NeRF).</p>
+          <h3><span lang="en">Research intern</span><span lang="ko">연구 인턴</span></h3>
+          <p class="org"><span lang="en">Autonomous Computation Systems Lab (ACSL), GIST</span><span lang="ko">GIST Autonomous Computation Systems Lab (ACSL)</span></p>
+          <p class="when"><span lang="en">Apr 2024 – Jun 2024</span><span lang="ko">2024.04 – 2024.06</span></p>
+          <p class="det"><span lang="en">Studied extracting 3D representations from 2D images using Neural Radiance Fields (NeRF).</span><span lang="ko">Neural Radiance Fields(NeRF)를 이용해 2D 이미지에서 3D 표현을 추출하는 방법을 공부함.</span></p>
         </article>
       </div>
     </section>
 
     <section class="cv-section" aria-labelledby="cv-publications">
-      <h2 id="cv-publications">Publications</h2>
+      <h2 id="cv-publications"><span lang="en">Publications</span><span lang="ko">논문</span></h2>
       <div class="cv-entries">
         <article class="cv-entry">
           <h3>When Prediction Is Not Enough: Identifying Hidden Structure under Partial Observation</h3>
-          <p class="org">EIML Workshop, ICML 2026</p>
+          <p class="org"><span lang="en">EIML Workshop, ICML 2026</span><span lang="ko">ICML 2026 EIML 워크숍</span></p>
           <p class="when">2026</p>
           <p class="det">Jeongjun Lee, Laura Mascarell, Lancelot Da Costa, Ukyo T. Tazawa, Sundong Kim.</p>
-          <a class="btn" href="assets/papers/when-prediction-is-not-enough.pdf" download><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 7 8 10.5 11.5 7M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Paper (PDF)</span></a>
+          <a class="btn" href="assets/papers/when-prediction-is-not-enough.pdf" download><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 7 8 10.5 11.5 7M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span lang="en">Paper (PDF)</span><span lang="ko">논문 (PDF)</span></span></a>
         </article>
       </div>
     </section>
 
     <section class="cv-section" aria-labelledby="cv-experience">
-      <h2 id="cv-experience">Experience</h2>
+      <h2 id="cv-experience"><span lang="en">Experience</span><span lang="ko">경력</span></h2>
       <div class="cv-entries">
         <article class="cv-entry">
-          <h3>Founder</h3>
+          <h3><span lang="en">Founder</span><span lang="ko">창업자</span></h3>
           <p class="org">GADA</p>
-          <p class="when">Apr 2023 – Aug 2025</p>
-          <p class="det">Founded an early-stage venture and led a 3-person team; designed a travel-planning agent and developed the product concept and brand.</p>
+          <p class="when"><span lang="en">Apr 2023 – Aug 2025</span><span lang="ko">2023.04 – 2025.08</span></p>
+          <p class="det"><span lang="en">Founded an early-stage venture and led a 3-person team; designed a travel-planning agent and developed the product concept and brand.</span><span lang="ko">초기 단계 스타트업을 창업해 3인 팀을 이끌었으며, 여행 계획 에이전트를 설계하고 제품 콘셉트와 브랜드를 개발함.</span></p>
         </article>
       </div>
     </section>
 
     <section class="cv-section" aria-labelledby="cv-honors">
-      <h2 id="cv-honors">Honors</h2>
+      <h2 id="cv-honors"><span lang="en">Honors</span><span lang="ko">수상 및 선정</span></h2>
       <div class="cv-entries">
         <article class="cv-entry">
-          <h3>Research Track, GIST AI Graduate School Creative Fusion Competition (AX Challenge)</h3>
+          <h3><span lang="en">Research Track, GIST AI Graduate School Creative Fusion Competition (AX Challenge)</span><span lang="ko">GIST AI대학원 창의융합경진대회(AX 챌린지) 연구 트랙</span></h3>
           <p class="org">GIST</p>
           <p class="when">2026</p>
-          <p class="det">Selected participant.</p>
+          <p class="det"><span lang="en">Selected participant.</span><span lang="ko">참가자로 선정.</span></p>
         </article>
       </div>
     </section>
 
     <section class="cv-section" aria-labelledby="cv-skills">
-      <h2 id="cv-skills">Skills</h2>
+      <h2 id="cv-skills"><span lang="en">Skills</span><span lang="ko">기술</span></h2>
       <div class="cv-entries">
         <ul class="tags"><li>Python</li><li>C/C++</li><li>MATLAB</li><li>NumPy</li><li>SciPy</li><li>Matplotlib</li><li>PyTorch</li><li>JAX</li><li>LaTeX</li><li>HTML</li></ul>
       </div>
     </section>
 
     <footer class="site-footer">
-      <span>Althea Lee · Gwangju, South Korea</span>
-      <span><a href="mailto:sweetautumnfox@gm.gist.ac.kr">Email</a> · <a href="https://github.com/sweetautumnfox">GitHub</a> · <a href="cv.html">CV</a></span>
+      <span><span lang="en">Althea Lee · Gwangju, South Korea</span><span lang="ko">이시아 · 대한민국 광주</span></span>
+      <span><a href="mailto:sweetautumnfox@gm.gist.ac.kr"><span lang="en">Email</span><span lang="ko">이메일</span></a> · <a href="https://github.com/sweetautumnfox">GitHub</a> · <a href="cv.html">CV</a></span>
     </footer>
 
   </main>
