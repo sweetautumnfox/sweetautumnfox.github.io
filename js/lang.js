@@ -8,9 +8,7 @@
   var q = /[?&]lang=(en|ko)\b/.exec(location.search);
   if (q) lang = q[1];
   if (!lang) { try { lang = localStorage.getItem(KEY); } catch (e) {} }
-  if (lang !== 'en' && lang !== 'ko') {
-    lang = /^ko\b/i.test(navigator.language || '') ? 'ko' : 'en';
-  }
+  if (lang !== 'en' && lang !== 'ko') lang = 'en';
   set(lang);
   document.addEventListener('click', function (e) {
     var btn = e.target.closest && e.target.closest('.lang-toggle');
