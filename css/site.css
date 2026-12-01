@@ -543,3 +543,5 @@ html[data-lang="ko"] :is(.site-nav, .mono, .section-label, .about-label, .site-f
   .card .status, .project .status, .tags, .cv-section > h2, .cv-entry .when, .btn, .links-list .lk) {
   word-spacing: -0.28em;
 }
+
+.intro-text h1 .name { color: var(--amber); }
